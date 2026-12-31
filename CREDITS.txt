@@ -1,0 +1,3 @@
+3D engine: three.js (MIT licence) - see CREDITS_threejs_LICENSE.txt
+People: Microsoft Rocketbox avatar library (MIT licence) - see CREDITS_avatars_LICENSE.txt
+All packaging, brand names, prices and signs are invented for this visualisation.

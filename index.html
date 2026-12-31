@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Supermarket at Tirora · 3D Virtual Tour</title>
+<meta name="claude:search" content="An interactive first-person 3D walkthrough of a two-floor supermarket. Visitors walk the aisles, climb the stairs, jump to departments and switch to overview or top-plan views. Also a virtual store tour.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="fade"></div>
+<div id="loader"><div><p class="eyebrow">3D virtual tour</p><h1>Supermarket at Tirora</h1><div id="bar"><i></i></div><p id="loadtext">Loading…</p></div></div>
+<header>
+  <button id="menu" title="Departments" aria-label="Departments">☰</button>
+  <div class="title"><h1>Supermarket at Tirora</h1><span id="where">Main Entrance</span></div>
+  <nav>
+    <div class="seg"><button data-floor="0">Ground</button><button data-floor="1">First</button></div>
+    <div class="seg"><button data-mode="walk" class="on">Walk</button><button data-mode="overview">Overview</button><button data-mode="top">Top plan</button></div>
+    <div class="seg"><button id="reset" title="Back to the entrance (R)">Reset</button><button id="helpbtn">Help</button><button id="full" title="Fullscreen (F)">Fullscreen</button></div>
+  </nav>
+</header>
+<aside><h2>Departments</h2><div id="depts"></div>
+  <div class="tools"><label>Walking speed <input id="speed" type="range" min="0.8" max="3.5" step="0.1" value="1.6"></label><button id="qual">Quality</button></div>
+</aside>
+<div id="mapbox"><canvas id="map" width="416" height="440"></canvas><span id="maplabel"></span></div>
+<div id="pad"><button data-k="ArrowUp" aria-label="Forward">▲</button><button data-k="ArrowLeft" aria-label="Turn left">◀</button><button data-k="ArrowDown" aria-label="Back">▼</button><button data-k="ArrowRight" aria-label="Turn right">▶</button></div>
+<div id="crosshair"></div>
+<div id="help"><h2>How to look around</h2>
+  <p><b>Drag</b> to look in any direction</p><p><b>Click the floor</b> to walk there</p>
+  <p><b>W A S D</b> or <b>arrow keys</b> to walk (hold <b>Shift</b> to hurry)</p><p><b>Scroll</b> to zoom in on products</p>
+  <p>Choose a <b>department</b>, or click the small map</p><p>The stairs at the back right lead up to the first floor</p><button>Start exploring</button></div>
+<noscript>This tour needs JavaScript.</noscript>
+<script src="js/people-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
